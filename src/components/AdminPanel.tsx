@@ -6,7 +6,6 @@ import MathText from './MathText';
 import * as XLSX from 'xlsx';
 import { parseWordToQuiz, ParsedQuestion } from '../utils/wordParser';
 import QuizPreview from './QuizPreview';
-import { solveQuestion } from '../services/geminiService';
 import StudentWeeklyStatsModal from './StudentWeeklyStatsModal';
 import MathEquationToolbar from './MathEquationToolbar';
 import { hydrateQuestionForAdmin, prepareQuestionForFirestore, sealClassPasscode, unsealClassPasscodeForAdmin, getDefaultClassPasscodeSeals } from '../utils/security';
