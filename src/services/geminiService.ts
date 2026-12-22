@@ -1,9 +1,9 @@
 import { GoogleGenAI, Type } from "@google/genai";
 
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
-
 export async function solveQuestion(content: string, options: string[]): Promise<number> {
   try {
+    // Khởi tạo Gemini khi thực sự cần giải câu hỏi, không khởi tạo lúc tải trang.
+    const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
     const prompt = `Bạn là một giáo viên Toán chuyên nghiệp. Hãy giải câu hỏi trắc nghiệm sau và chọn đáp án đúng nhất (0 cho A, 1 cho B, 2 cho C, 3 cho D).
     
 Câu hỏi: ${content}
